@@ -1,0 +1,23 @@
+{
+ "faixa": "lavanda",
+ "rotulo": "Pesquisa",
+ "manchete": "Amadores usam o Claude para achar candidato a planeta anão",
+ "sub": "Um objeto de cerca de 590 km que pode ser um planeta anão",
+ "itens": {
+  "rotulo": "A descoberta",
+  "lista": [
+   {
+    "destaque": "O código",
+    "texto": "escrito pelo Claude, achou o objeto em imagens do Observatório Vera C. Rubin"
+   },
+   {
+    "destaque": "Jurić, do Rubin",
+    "texto": "diz que o objeto provavelmente é real"
+   }
+  ]
+ },
+ "por_que_importa": [
+  "Antes, só um programador experiente montava buscas assim.",
+  "Agora, quem sabe o que procurar \"tem uma equipe de engenharia de software ao seu alcance\"."
+ ]
+}

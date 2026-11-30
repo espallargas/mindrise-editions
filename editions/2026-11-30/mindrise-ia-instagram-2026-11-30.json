@@ -1,0 +1,41 @@
+{
+ "faixa": "lavanda",
+ "capa": {
+  "manchete": "Amadores usam o Claude para achar candidato a planeta anão"
+ },
+ "miolo": [
+  {
+   "tipo": "texto",
+   "rotulo": "O que aconteceu",
+   "titulo": "Um código escrito pelo Claude achou o objeto",
+   "paragrafos": [
+    "Os engenheiros Joshua Wolk e Luke Farritor e o pesquisador de IA Will DePue usaram o Claude para escrever o código que achou, em imagens do Observatório Vera C. Rubin, um objeto de cerca de 590 km que pode ser um planeta anão."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "rotulo": "A verificação",
+   "titulo": "O objeto provavelmente é real",
+   "paragrafos": [
+    "Mario Jurić, astrônomo que lidera a equipe de Sistema Solar do Rubin, diz que o objeto provavelmente é real.",
+    "A União Astronômica Internacional ainda não reconheceu o objeto."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "rotulo": "Harvard",
+   "titulo": "Outro candidato na mesma região",
+   "paragrafos": [
+    "Matthew Holman, de Harvard, cuja equipe achou outro candidato na mesma região em outubro, diz que não está claro como a busca foi feita e que o Claude provavelmente usou ferramentas abertas que o próprio Holman criou."
+   ]
+  }
+ ],
+ "por_que_importa": {
+  "rotulo": "Pesquisa",
+  "texto": "Antes, segundo Jurić, só um programador experiente montava buscas assim; agora, quem tem uma ideia e sabe o que procurar \"tem uma equipe de engenharia de software ao seu alcance\". O objeto ainda é um candidato, mas, com um modelo comercial e imagens do Rubin, amadores já disputam com Harvard as descobertas na fronteira do Sistema Solar."
+ },
+ "tambem": [
+  "Anthropic nega sabotagem, mas admite frear o Claude em pesquisa de IA",
+  "Regulador e juiz param obras de data centers do Google na Europa e nos EUA"
+ ]
+}
