@@ -1,0 +1,42 @@
+{
+ "faixa": "ameixa-dark",
+ "capa": {
+  "manchete": "Anthropic adia treino do próximo modelo e pede leis para frear a IA"
+ },
+ "miolo": [
+  {
+   "tipo": "texto",
+   "rotulo": "O que aconteceu",
+   "titulo": "O treino do próximo modelo fica para janeiro",
+   "paragrafos": [
+    "A Anthropic adiou de novembro para janeiro o início do treino de seu próximo modelo e está transferindo mais de 100 técnicos de outras áreas para o time de segurança.",
+    "Dario Amodei, que comanda a empresa, diz que nenhum incidente motivou o adiamento."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "rotulo": "A regra interna",
+   "titulo": "Espera de 14 dias antes de usar um modelo de ponta",
+   "paragrafos": [
+    "Depois de treinar um modelo de ponta, a empresa vai esperar 14 dias antes de usá-lo na pesquisa dos modelos seguintes."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "rotulo": "A proposta de lei",
+   "titulo": "Testes obrigatórios e uma espera maior",
+   "paragrafos": [
+    "Na proposta de lei, Amodei pede testes obrigatórios e uma espera maior, de 60 a 90 dias, antes que um modelo novo ajude a criar o seguinte.",
+    "Andrew Yoon, da CivAI, ONG de segurança de IA, disse que os dois prazos ainda são \"rápidos demais\"."
+   ]
+  }
+ ],
+ "por_que_importa": {
+  "rotulo": "Anthropic",
+  "texto": "Até agora, cada lab decidia sozinho quando treinar o próximo modelo, e quem parava perdia terreno: desde que a Anthropic lançou seu último modelo, em 9 de novembro, Google e OpenAI lançaram ao menos cinco. O objetivo é deixar os modelos mais alinhados ao que as pessoas querem antes que fiquem capazes demais para serem freados. Fica a pergunta: se os Estados Unidos aprovarem a lei, qual ritmo a China vai imprimir?"
+ },
+ "tambem": [
+  "Claude acha ataque teórico à criptografia feita para resistir a computadores quânticos",
+  "Google recua e deixa usuário manter o histórico fora do treino de IA"
+ ]
+}

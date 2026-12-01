@@ -1,0 +1,22 @@
+{
+ "faixa": "ameixa-dark",
+ "rotulo": "Anthropic",
+ "manchete": "Anthropic adia treino do próximo modelo e pede leis para frear a IA",
+ "itens": {
+  "rotulo": "O que muda",
+  "lista": [
+   {
+    "destaque": "Adiou",
+    "texto": "de novembro para janeiro o início do treino de seu próximo modelo"
+   },
+   {
+    "destaque": "Transferindo",
+    "texto": "mais de 100 técnicos de outras áreas para o time de segurança"
+   }
+  ]
+ },
+ "por_que_importa": [
+  "Até agora, cada lab decidia sozinho quando treinar o próximo modelo.",
+  "O ensaio de Amodei pede lei federal como piso."
+ ]
+}
