@@ -1,0 +1,11 @@
+{
+ "data": "2026-12-02",
+ "fundo": "ameixa-dark",
+ "motivo": "celulas-na-tela",
+ "ideia": "Uma tela de computador com seis células em grade, uma delas escura por ter reagido: o CellGemma, do Google, testa remédios em células dentro do computador e aponta as que respondem.",
+ "evento": {
+  "titulo": "Google DeepMind lança CellGemma, modelo aberto que prevê resposta de células a tratamentos (Ciência)",
+  "empresa": "Google DeepMind",
+  "categoria": "Modelos"
+ }
+}
