@@ -1,0 +1,41 @@
+{
+ "faixa": "lavanda",
+ "capa": {
+  "manchete": "Google libera IA que testa remédios em células dentro do computador"
+ },
+ "miolo": [
+  {
+   "tipo": "texto",
+   "rotulo": "O que aconteceu",
+   "titulo": "Qualquer laboratório pode baixar e rodar o CellGemma",
+   "paragrafos": [
+    "O Google DeepMind lançou nesta terça o CellGemma, que prevê como células humanas respondem a drogas e edições genéticas, e que qualquer laboratório pode baixar e rodar num único computador potente."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "rotulo": "O teste",
+   "titulo": "Mais de 1 milhão de simulações contra câncer de tireoide",
+   "paragrafos": [
+    "Em mais de 1 milhão de simulações, ele buscou drogas e genes capazes de fazer células de câncer de tireoide exibirem a GPNMB, proteína que serve de alvo a uma terapia celular."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "rotulo": "O resultado",
+   "titulo": "Drogas deixaram o tumor vulnerável a uma terapia celular",
+   "paragrafos": [
+    "Com as drogas escolhidas, as células do tumor passaram a ser eliminadas por células CAR-T, células de defesa modificadas para atacar a GPNMB. Sem as drogas, as CAR-T não conseguiam eliminá-las.",
+    "A prova parou em células de laboratório, sem testes em pacientes."
+   ]
+  }
+ ],
+ "por_que_importa": {
+  "rotulo": "Google DeepMind",
+  "texto": "Hoje, escolher quais drogas testar contra um alvo exige rodadas de testes com células em laboratório. É uma prova de conceito do próprio Google, mas já põe a empresa nas duas pontas da corrida por remédios feitos com IA. Ela distribui de graça o modelo que escolhe candidatos e mantém a Isomorphic Labs, empresa criada no Google DeepMind que captou US$ 5 bilhões (cerca de R$ 28 bilhões) para testar seus próprios remédios em humanos."
+ },
+ "tambem": [
+  "Amazon lança modelo aberto e encosta em líder chinês",
+  "Nvidia divide com a Cerebras o trabalho de rodar agentes de IA"
+ ]
+}

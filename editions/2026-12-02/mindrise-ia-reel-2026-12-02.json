@@ -1,0 +1,23 @@
+{
+ "faixa": "lavanda",
+ "rotulo": "Google DeepMind",
+ "manchete": "Google libera IA que testa remédios em células dentro do computador",
+ "sub": "Qualquer laboratório pode baixar e rodar",
+ "itens": {
+  "rotulo": "O teste",
+  "lista": [
+   {
+    "destaque": "Buscou",
+    "texto": "drogas capazes de fazer células de câncer de tireoide exibirem a GPNMB"
+   },
+   {
+    "destaque": "Com as drogas",
+    "texto": "as células do tumor passaram a ser eliminadas por células CAR-T"
+   }
+  ]
+ },
+ "por_que_importa": [
+  "É uma prova de conceito do próprio Google, mas já põe a empresa nas duas pontas da corrida por remédios feitos com IA.",
+  "Ela distribui de graça o modelo que escolhe candidatos."
+ ]
+}
