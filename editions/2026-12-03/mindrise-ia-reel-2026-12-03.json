@@ -1,0 +1,8 @@
+{"faixa": "ameixa-dark",
+ "rotulo": "Google",
+ "manchete": "Gemini responde por voz 3 vezes mais rápido e chega ao Tradutor",
+ "itens": {"rotulo": "O que chega", "lista": [
+   {"destaque": "Gemini 4 Live", "texto": "modelo de voz mais de três vezes mais rápido que seu antecessor"},
+   {"destaque": "Tradutor", "texto": "tradução em tempo real com qualquer fone de ouvido, no mundo todo"}]},
+ "por_que_importa": ["Mais de um segundo de silêncio fazia conversas com uma IA soarem como uma ligação com atraso.",
+                     "Só o Tradutor tem mais de um bilhão de usuários por mês."]}

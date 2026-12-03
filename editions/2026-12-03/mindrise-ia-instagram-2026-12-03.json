@@ -1,0 +1,42 @@
+{
+ "faixa": "ameixa-dark",
+ "capa": {
+  "manchete": "Gemini responde por voz 3 vezes mais rápido e chega ao Tradutor"
+ },
+ "miolo": [
+  {
+   "tipo": "texto",
+   "rotulo": "O que aconteceu",
+   "titulo": "Google lança o Gemini 4 Live",
+   "paragrafos": [
+    "O Google lançou nesta quarta o Gemini 4 Live, modelo de voz mais de três vezes mais rápido que seu antecessor, e um modelo de tradução em tempo real em mais de 70 idiomas.",
+    "No modo de conversa por voz do Gemini, a IA levava mais de um segundo para começar a responder."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "rotulo": "Onde chega",
+   "titulo": "Tradução em tempo real no Google Tradutor",
+   "paragrafos": [
+    "A tradução em tempo real funciona com qualquer fone de ouvido e chega ao app Google Tradutor no mundo todo, no Android e no iPhone.",
+    "O Gemini 4 Live já está no app do Gemini, e a tradução em tempo real chega também ao Meet, para assinantes elegíveis."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "rotulo": "Desempenho",
+   "titulo": "Cerca de 80% das tarefas num teste de agentes de voz",
+   "paragrafos": [
+    "Num teste de agentes de voz, o Gemini 4 Live completou cerca de 80% das tarefas, contra 87% da Phonic AI, startup de agentes de voz, segundo a VentureBeat."
+   ]
+  }
+ ],
+ "por_que_importa": {
+  "rotulo": "Google",
+  "texto": "Mais de um segundo de silêncio antes de cada resposta fazia conversas com uma IA soarem como uma ligação com atraso. Na comparação da VentureBeat, o Google agora começa a falar quase um segundo antes do GPT-Live-1, modelo de voz da OpenAI. Na disputa pela voz, a vantagem do Google é entregar os modelos prontos a uma base enorme: só o Tradutor tem mais de um bilhão de usuários por mês."
+ },
+ "tambem": [
+  "AWS leva o Claude ao data center de bancos e governos",
+  "NSA cita descobertas de IA e pede pressa na troca da criptografia"
+ ]
+}
