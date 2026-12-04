@@ -1,0 +1,23 @@
+{
+ "faixa": "lavanda",
+ "rotulo": "Meta",
+ "manchete": "Meta traz ao Brasil agente grátis que trabalha 24 horas e funciona no WhatsApp",
+ "itens": {
+  "rotulo": "Como funciona",
+  "lista": [
+   {
+    "destaque": "Planos pagos",
+    "texto": "a partir de R$ 86 por mês, com o Muse Wonder"
+   },
+   {
+    "destaque": "Parceiros",
+    "texto": "como Drogasil, Decolar e Rappi"
+   }
+  ]
+ },
+ "por_que_importa": [
+  "ChatGPT, Claude e Copilot ficaram até aqui fora do WhatsApp.",
+  "A Meta põe o seu, de graça, no aplicativo em que o brasileiro já conversa."
+ ],
+ "sub": "Com plano gratuito e acesso pelo WhatsApp"
+}

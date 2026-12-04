@@ -1,0 +1,43 @@
+{
+ "faixa": "lavanda",
+ "capa": {
+  "manchete": "Meta traz ao Brasil agente grátis que trabalha 24 horas e funciona no WhatsApp"
+ },
+ "miolo": [
+  {
+   "tipo": "texto",
+   "rotulo": "O que aconteceu",
+   "titulo": "O Muse chegou ao Brasil",
+   "paragrafos": [
+    "A Meta lançou nesta quinta no Brasil o Muse, agente de IA que recebe um objetivo, monta um plano e cumpre as etapas sozinho, inclusive pelo WhatsApp.",
+    "Em setembro, a Meta lançou nos EUA o Muse."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "rotulo": "Planos",
+   "titulo": "Plano gratuito e planos pagos a partir de R$ 86",
+   "paragrafos": [
+    "Além do plano gratuito, há planos pagos a partir de R$ 86 por mês, com o Muse Wonder, modelo mais avançado da Meta.",
+    "A Meta não informa o limite de uso do plano gratuito no Brasil."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "rotulo": "Parceiros",
+   "titulo": "Drogasil, Decolar e Rappi entre os parceiros",
+   "paragrafos": [
+    "O Muse estreia com parceiros como Drogasil, Decolar e Rappi e pede aprovação do usuário antes de fazer compras e enviar e-mails.",
+    "Por padrão, o Muse usa as conversas dos usuários para treinar a IA da Meta."
+   ]
+  }
+ ],
+ "por_que_importa": {
+  "rotulo": "Meta",
+  "texto": "ChatGPT, Claude e Copilot ficaram até aqui fora do WhatsApp por causa das taxas que a Meta cobra para chegar ao aplicativo. Nos EUA, a Amazon barra desde setembro as compras do Muse em seu site, alegando que o agente não se identifica como IA, mas aqui ele estreou com dezenas de empresas parceiras. Na disputa pelos agentes pessoais no Brasil, a Meta põe o seu, de graça, no aplicativo em que o brasileiro já conversa e onde os rivais ainda não chegaram."
+ },
+ "tambem": [
+  "OpenAI libera assistente que trabalha sozinho para assinantes do ChatGPT Plus",
+  "Alibaba lança modelo aberto que entende vídeo e roda no seu computador"
+ ]
+}
