@@ -1,0 +1,42 @@
+{
+ "faixa": "ameixa-dark",
+ "capa": {
+  "manchete": "Anthropic e OpenAI acham fraquezas em criptografia e antecipam sua troca para 2027"
+ },
+ "miolo": [
+  {
+   "tipo": "texto",
+   "rotulo": "O que aconteceu",
+   "titulo": "Modelos ainda não lançados acharam as fraquezas",
+   "paragrafos": [
+    "A Anthropic e a OpenAI contaram neste fim de semana que modelos ainda não lançados das duas acharam, separadamente, fraquezas na matemática de parte da criptografia da internet e que, segundo elas, sempre existiram."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "rotulo": "Contexto",
+   "titulo": "A NSA pediu pressa na troca da criptografia",
+   "paragrafos": [
+    "Na última quarta-feira, a NSA, agência de inteligência dos EUA, pediu pressa na troca da criptografia por causa de \"descobertas\" de empresas de IA.",
+    "Neste fim de semana, Anthropic e OpenAI revelaram que as descobertas eram delas."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "rotulo": "O prazo",
+   "titulo": "Migração antecipada para 2027",
+   "paragrafos": [
+    "Segundo as empresas, as fraquezas não são ameaça imediata e não afetam os padrões americanos de criptografia feita para resistir a computadores quânticos.",
+    "As duas anteciparam para o primeiro semestre de 2027 a migração de seus sistemas para essa criptografia, antes planejada para daqui a alguns anos."
+   ]
+  }
+ ],
+ "por_que_importa": {
+  "rotulo": "Anthropic e OpenAI",
+  "texto": "O risco para a criptografia dos bancos era medido pelo avanço dos computadores quânticos. Agora são modelos de IA que acham as fraquezas, e o prazo de troca das duas empresas encolheu de anos para meses. As empresas não publicaram seus métodos, mas a NSA, que pediu pressa na troca, e a Cloudflare já tratam os achados como riscos iminentes."
+ },
+ "tambem": [
+  "Nvidia adia relatório à SEC e admite falhas nos controles internos",
+  "Modelo aberto da Amazon ajusta previsões de demanda a partir de uma frase"
+ ]
+}

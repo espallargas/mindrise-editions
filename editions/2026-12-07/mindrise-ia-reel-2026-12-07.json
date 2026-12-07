@@ -1,0 +1,23 @@
+{
+ "faixa": "ameixa-dark",
+ "rotulo": "Anthropic e OpenAI",
+ "manchete": "Anthropic e OpenAI acham fraquezas em criptografia e antecipam sua troca para 2027",
+ "sub": "Neste fim de semana",
+ "itens": {
+  "rotulo": "Os detalhes",
+  "lista": [
+   {
+    "destaque": "Risco",
+    "texto": "segundo as empresas, as fraquezas não são ameaça imediata"
+   },
+   {
+    "destaque": "2027",
+    "texto": "as duas anteciparam a migração de seus sistemas"
+   }
+  ]
+ },
+ "por_que_importa": [
+  "Agora são modelos de IA que acham as fraquezas, e o prazo de troca encolheu de anos para meses.",
+  "As empresas não publicaram seus métodos."
+ ]
+}
