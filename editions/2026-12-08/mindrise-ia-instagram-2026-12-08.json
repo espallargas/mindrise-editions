@@ -1,0 +1,43 @@
+{
+ "faixa": "lavanda",
+ "capa": {
+  "manchete": "Modelo aberto da Cohere passa Microsoft e Mistral ao transcrever português"
+ },
+ "miolo": [
+  {
+   "tipo": "texto",
+   "rotulo": "O que aconteceu",
+   "titulo": "Modelo aberto da Cohere transcreve áudio em 14 idiomas",
+   "paragrafos": [
+    "O Transcribe 2, que a Cohere liberou nesta segunda como nova versão de seu modelo aberto de transcrição, transcreve áudio em 14 idiomas e pode ser baixado e rodado no próprio computador.",
+    "O Transcribe 2 Nano, versão mais enxuta, iguala a precisão do modelo de março com um quarto do tamanho e roda em notebooks."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "rotulo": "Português",
+   "titulo": "A nova versão erra cerca de um terço menos em português",
+   "paragrafos": [
+    "A primeira versão, de março, ficava atrás dos rivais em português, segundo o TechCrunch; a nova erra cerca de um terço menos no idioma, diz a Cohere.",
+    "Nos testes da própria Cohere, ele erra menos em português que a versão mais enxuta do modelo da Mistral e que o da Microsoft."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "rotulo": "Os rivais",
+   "titulo": "ElevenLabs e Microsoft ainda vencem em alguns testes",
+   "paragrafos": [
+    "Na média dos idiomas europeus testados, o modelo da ElevenLabs, empresa de IA de voz, ainda erra um pouco menos.",
+    "O modelo da Microsoft vence quando a fala mistura idiomas."
+   ]
+  }
+ ],
+ "por_que_importa": {
+  "rotulo": "Cohere",
+  "texto": "Transcrição de qualidade em português passa a estar num modelo que qualquer empresa baixa e roda em seu próprio servidor ou notebook. A Cohere chega logo depois de o Google levar, na semana passada, seus novos modelos de voz ao Tradutor, ao Gemini e ao Meet. A vantagem da Cohere é pequena e foi medida pela própria empresa, mas, se confirmada, quem cobra por transcrição em português passa a competir com um modelo gratuito."
+ },
+ "tambem": [
+  "Nvidia libera IA que simula a atmosfera do planeta com 50 vezes menos energia",
+  "Gemini aprende com a prática num jogo de tabuleiro, relendo as próprias anotações"
+ ]
+}

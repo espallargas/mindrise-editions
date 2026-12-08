@@ -1,0 +1,23 @@
+{
+ "faixa": "lavanda",
+ "rotulo": "Cohere",
+ "manchete": "Modelo aberto da Cohere passa Microsoft e Mistral ao transcrever português",
+ "sub": "Nesta segunda",
+ "itens": {
+  "rotulo": "Os detalhes",
+  "lista": [
+   {
+    "destaque": "Português",
+    "texto": "a nova erra cerca de um terço menos no idioma"
+   },
+   {
+    "destaque": "Nano",
+    "texto": "versão mais enxuta, roda em notebooks"
+   }
+  ]
+ },
+ "por_que_importa": [
+  "Transcrição de qualidade em português passa a estar num modelo que qualquer empresa baixa.",
+  "A vantagem da Cohere é pequena e foi medida pela própria empresa."
+ ]
+}
