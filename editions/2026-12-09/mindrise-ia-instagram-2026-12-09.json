@@ -1,0 +1,41 @@
+{
+ "faixa": "ameixa-dark",
+ "capa": {
+  "manchete": "Por um terço do preço, Copilot lidera ranking de agentes de programação"
+ },
+ "miolo": [
+  {
+   "tipo": "texto",
+   "rotulo": "O que aconteceu",
+   "titulo": "Copilot fica em primeiro entre 17 agentes",
+   "paragrafos": [
+    "O GitHub anunciou nesta segunda que o Copilot Fusion ficou em primeiro entre 17 agentes no ranking da Artificial Analysis, que testa agentes de programação, por um terço do preço por tarefa do Claude Code com o Opus 5.5, agente e modelo da Anthropic."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "rotulo": "Como funciona",
+   "titulo": "Em cada etapa, um modelo sozinho ou vários",
+   "paragrafos": [
+    "Em cada etapa, o Fusion usa um modelo sozinho ou combina vários: um juiz dá nota à resposta e chama um modelo mais forte se ela for fraca, ou modelos de outra família a criticam."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "rotulo": "Os limites",
+   "titulo": "Trocar de modelo no meio da tarefa custa caro",
+   "paragrafos": [
+    "Trocar de modelo no meio da tarefa faz o cliente pagar de novo por todo o histórico da conversa, e por isso o Fusion mantém um modelo principal e só o troca quando a tarefa muda.",
+    "O próprio GitHub admite que, em conversas com várias rodadas, nenhuma combinação superou o melhor modelo sozinho."
+   ]
+  }
+ ],
+ "por_que_importa": {
+  "rotulo": "GitHub",
+  "texto": "Até aqui, os labs disputavam o mercado de agentes de programação vendendo o próprio modelo no próprio agente, como a Anthropic faz com o Claude Code. O Fusion chegou ao topo combinando modelos de famílias diferentes e escolhendo o mais barato capaz de resolver cada etapa. A vantagem no ranking é de um ponto sobre o segundo colocado e de dois sobre o Claude Code, mas, para quem paga por tarefa, custar um terço dele pesa mais."
+ },
+ "tambem": [
+  "Nova IA de imagem do Google edita objeto por objeto",
+  "Modelo barato da Meta empata com rival da OpenAI e custa menos da metade"
+ ]
+}

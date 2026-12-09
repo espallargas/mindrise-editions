@@ -1,0 +1,23 @@
+{
+ "faixa": "ameixa-dark",
+ "rotulo": "GitHub",
+ "manchete": "Por um terço do preço, Copilot lidera ranking de agentes de programação",
+ "sub": "Nesta segunda",
+ "itens": {
+  "rotulo": "Os detalhes",
+  "lista": [
+   {
+    "destaque": "Ranking",
+    "texto": "primeiro entre 17 agentes de programação"
+   },
+   {
+    "destaque": "Juiz",
+    "texto": "dá nota à resposta e chama um modelo mais forte se ela for fraca"
+   }
+  ]
+ },
+ "por_que_importa": [
+  "O Fusion chegou ao topo combinando modelos de famílias diferentes.",
+  "Para quem paga por tarefa, custar um terço pesa mais."
+ ]
+}
