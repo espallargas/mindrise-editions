@@ -1,0 +1,42 @@
+{
+ "faixa": "lavanda",
+ "capa": {
+  "manchete": "Modelo aberto chinês empata com o Claude Mythos 5 em ataques a redes"
+ },
+ "miolo": [
+  {
+   "tipo": "texto",
+   "rotulo": "O que aconteceu",
+   "titulo": "Modelo aberto invade redes tão bem quanto o Mythos 5",
+   "paragrafos": [
+    "O AISI, órgão do governo britânico que testa modelos de IA, mostrou nesta terça que o Kimi K3.1 Pro, modelo aberto da chinesa Moonshot AI, invadiu redes simuladas de empresas tão bem quanto o Claude Mythos 5."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "rotulo": "O teste",
+   "titulo": "3 de 10 tentativas contra 2",
+   "paragrafos": [
+    "Numa rede com antivírus em cada máquina, o Kimi completou a invasão em 3 de 10 tentativas e o Mythos 5, em 2. Para o AISI, essa diferença é normal entre uma rodada e outra do teste.",
+    "O Kimi não recusou nenhuma tarefa do teste, e cada invasão completa custou em média US$ 42 (cerca de R$ 240)."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "rotulo": "O Mythos 5",
+   "titulo": "O Mythos 5 já não é o modelo mais capaz da Anthropic",
+   "paragrafos": [
+    "Em junho, a Anthropic lançou o Claude Mythos 5, que o AISI considera o modelo fechado mais avançado daquele mês.",
+    "O AISI testou o Mythos 5 sem as proteções da Anthropic e lembra que hoje ele já não é o modelo mais capaz da empresa."
+   ]
+  }
+ ],
+ "por_que_importa": {
+  "rotulo": "Pesquisa",
+  "texto": "Para conter ataques com IA, os labs fechados controlam quem usa seus modelos mais capazes e com quais travas. Meses depois do Mythos 5, um modelo aberto faz o mesmo trabalho, e, segundo o AISI, suas travas podem ser removidas por quem o baixar. Na disputa entre labs que vendem acesso controlado e modelos que qualquer um baixa, restringir o acesso aos modelos fechados protege as redes só enquanto os abertos não os alcançam."
+ },
+ "tambem": [
+  "Claude ganha página para achar e copiar ferramentas criadas por colegas",
+  "Cloudflare libera auditor de segurança que roda com qualquer modelo de ponta"
+ ]
+}
