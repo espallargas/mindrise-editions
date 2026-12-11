@@ -1,0 +1,23 @@
+{
+ "faixa": "ameixa-dark",
+ "rotulo": "Google DeepMind",
+ "manchete": "IA do Google mapeia qual enzima marca cada proteína dentro das células",
+ "sub": "Nesta quinta",
+ "itens": {
+  "rotulo": "Os detalhes",
+  "lista": [
+   {
+    "destaque": "Quinases",
+    "texto": "o modelo prevê qual quinase age em cada ponto"
+   },
+   {
+    "destaque": "Levedura",
+    "texto": "o modelo acertou até numa levedura que nunca viu no treino"
+   }
+  ]
+ },
+ "por_que_importa": [
+  "O AlphaFold mostrou como as proteínas são; o Kinome tenta mostrar como elas agem umas sobre as outras.",
+  "O objetivo é trocar meses de triagem por dias de experimentos dirigidos."
+ ]
+}

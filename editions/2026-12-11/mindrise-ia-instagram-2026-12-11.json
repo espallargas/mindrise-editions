@@ -1,0 +1,43 @@
+{
+ "faixa": "ameixa-dark",
+ "capa": {
+  "manchete": "IA do Google mapeia qual enzima marca cada proteína dentro das células"
+ },
+ "miolo": [
+  {
+   "tipo": "texto",
+   "rotulo": "O que aconteceu",
+   "titulo": "Kinome prevê como as proteínas passam sinais umas às outras",
+   "paragrafos": [
+    "O Google DeepMind apresentou nesta quinta o AlphaFold Kinome, que prevê como as proteínas passam sinais umas às outras em humanos e em cinco organismos usados em laboratório.",
+    "O modelo acertou até numa levedura que nunca viu no treino."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "rotulo": "As quinases",
+   "titulo": "Qual quinase age em cada ponto",
+   "paragrafos": [
+    "Esses sinais dependem das quinases, enzimas que prendem um grupo fosfato em pontos específicos de outras proteínas para ligá-las ou desligá-las; o modelo prevê qual quinase age em cada ponto.",
+    "Para mais de 95% desses interruptores, a enzima responsável era desconhecida."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "rotulo": "O teste",
+   "titulo": "Os alvos previstos perderam o fosfato em minutos",
+   "paragrafos": [
+    "A quinase certa costuma aparecer entre as 12 primeiras sugestões do modelo, contra as 33 primeiras nas triagens de laboratório com fragmentos de proteínas.",
+    "No Francis Crick Institute, cientistas desligaram uma quinase da levedura, e os alvos previstos pelo modelo perderam o fosfato em minutos."
+   ]
+  }
+ ],
+ "por_que_importa": {
+  "rotulo": "Google DeepMind",
+  "texto": "O AlphaFold mostrou como as proteínas são; o Kinome tenta mostrar como elas agem umas sobre as outras e põe a quinase certa bem mais perto do topo da lista que as triagens de laboratório. O estudo ainda é um preprint e o mapa não muda nenhum tratamento hoje, mas, ao distribuir de graça as previsões do Kinome e o CellGemma, o Google DeepMind passa a influenciar por onde muitos laboratórios começam uma pesquisa. O objetivo é trocar meses de triagem por dias de experimentos dirigidos."
+ },
+ "tambem": [
+  "Google transcreve até 8 horas de áudio num só pedido",
+  "Zyphra lança modelo aberto 2,1 vezes mais rápido sem perder qualidade"
+ ]
+}
