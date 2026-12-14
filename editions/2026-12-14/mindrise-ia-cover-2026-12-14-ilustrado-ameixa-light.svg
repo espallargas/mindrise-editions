@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 315" width="1200" height="630">
+<rect x="0" y="0" width="600" height="315" fill="#B79AF0"/>
+<path d="M190 227.5 L190 137.5 A50 50 0 0 1 290 137.5 L290 227.5 Z" fill="#141413"/>
+<path d="M310 227.5 L310 137.5 A50 50 0 0 1 410 137.5 L410 227.5 Z" fill="#141413"/>
+<path d="M240 140 A30 30 0 0 0 240 200 Z" fill="#6B44A8"/>
+<path d="M240 140 A30 30 0 0 1 240 200 Z" fill="#FAF9F5"/>
+<path d="M360 158 A12 12 0 0 0 360 182 Z" fill="#6B44A8"/>
+<path d="M360 158 A12 12 0 0 1 360 182 Z" fill="#FAF9F5"/>
+</svg>
