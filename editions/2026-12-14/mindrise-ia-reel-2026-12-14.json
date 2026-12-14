@@ -1,0 +1,22 @@
+{
+ "faixa": "lavanda",
+ "rotulo": "OpenAI",
+ "manchete": "Novo GPT supera o Claude em teste de agentes por um décimo do preço",
+ "itens": {
+  "rotulo": "Os testes",
+  "lista": [
+   {
+    "destaque": "Terminal-Bench 4.1",
+    "texto": "o Astra superou por pouco o Claude Fable 5.2, com cerca de um décimo do preço por tarefa"
+   },
+   {
+    "destaque": "Artificial Analysis",
+    "texto": "põe o Fable 5.2 um ponto à frente no ranking"
+   }
+  ]
+ },
+ "por_que_importa": [
+  "A OpenAI não tirou da Anthropic o primeiro lugar no ranking geral, mas passou a disputar pelo preço.",
+  "Se a aposta der certo, a Anthropic terá de justificar o preço do Fable a cada tarefa."
+ ]
+}

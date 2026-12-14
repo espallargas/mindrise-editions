@@ -1,0 +1,41 @@
+{
+ "faixa": "lavanda",
+ "capa": {
+  "manchete": "Novo GPT supera o Claude em teste de agentes por um décimo do preço"
+ },
+ "miolo": [
+  {
+   "tipo": "texto",
+   "rotulo": "O que aconteceu",
+   "titulo": "A OpenAI lançou o GPT-6.3 Astra",
+   "paragrafos": [
+    "O GPT-6.3 Astra, que a OpenAI lançou na última sexta-feira no ChatGPT e no Codex, custa o mesmo que o antecessor para desenvolvedores, e, nos planos Plus, Pro e Business, a cota de uso incluída triplicou em relação à do GPT-6.2."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "rotulo": "Desempenho",
+   "titulo": "O Astra superou por pouco o Claude Fable 5.2",
+   "paragrafos": [
+    "No Terminal-Bench 4.1, teste de agentes de programação, o Astra superou por pouco o Claude Fable 5.2, da Anthropic, com cerca de um décimo do preço por tarefa, segundo a OpenAI."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "rotulo": "Ranking geral",
+   "titulo": "O Fable segue em primeiro",
+   "paragrafos": [
+    "No ranking geral da Artificial Analysis, empresa que compara modelos de IA, o Fable segue em primeiro.",
+    "O Astra arrisca mais respostas em vez de admitir que não sabe, e sua taxa de alucinação nos testes da Artificial Analysis subiu cinco pontos, para 64%."
+   ]
+  }
+ ],
+ "por_que_importa": {
+  "rotulo": "OpenAI",
+  "texto": "A OpenAI não tirou da Anthropic o primeiro lugar no ranking geral, mas passou a disputar pelo preço: o Astra fica logo atrás do Fable 5.2, custando uma fração do preço por tarefa. Com a receita aquém do esperado, a OpenAI aposta que empresas que pagam agentes por tarefa vão trocar um ponto no ranking geral por um preço bem menor. O Astra inventa mais respostas, mas, se a aposta der certo, a Anthropic terá de justificar o preço do Fable a cada tarefa."
+ },
+ "tambem": [
+  "OpenAI publica provas de problemas que matemático da Anthropic disse ter resolvido",
+  "Claude Duet sai da lista de espera e assume tarefas de forma autônoma"
+ ]
+}
