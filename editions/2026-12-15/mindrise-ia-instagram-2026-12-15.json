@@ -1,0 +1,14 @@
+{"faixa": "ameixa-dark",
+ "capa": {"manchete": "ChatGPT vê a tela do Mac e opera apps enquanto o usuário fala"},
+ "miolo": [
+  {"tipo": "texto", "rotulo": "O que aconteceu", "titulo": "A OpenAI apresentou o Skydive",
+   "paragrafos": ["O Skydive, que a OpenAI apresentou nesta segunda, clica, digita e navega entre os apps do Mac e começa a trabalhar enquanto o usuário ainda descreve a tarefa.",
+                  "Só os planos Pro e Business Premium têm acesso, e ainda não há data de lançamento para o Windows."]},
+  {"tipo": "texto", "rotulo": "Velocidade", "titulo": "O Skydive vê a tela do Mac como vídeo ao vivo",
+   "paragrafos": ["O ChatGPT já operava computadores a partir de capturas de tela tiradas entre uma ação e outra.",
+                  "Segundo a OpenAI, ele reage ao que vê na tela 17 vezes mais rápido que o modo anterior."]},
+  {"tipo": "texto", "rotulo": "Controle", "titulo": "O usuário retoma o controle ao mexer o mouse",
+   "paragrafos": ["O usuário assiste a cada passo e retoma o controle ao mexer o mouse; antes de enviar mensagens ou apagar arquivos de vez, o Skydive pede permissão ao usuário."]}
+ ],
+ "por_que_importa": {"rotulo": "OpenAI", "texto": "Até aqui, deixar a IA operar o computador era lento: numa tarefa de teste, o ChatGPT levava cerca de 11 minutos. O Skydive faz o mesmo em cerca de 2 minutos, com precisão parecida, enquanto o Duet, agente da Anthropic, trabalha num computador próprio na nuvem. A confiabilidade do Skydive só foi vista em demonstrações, mas a OpenAI aposta que o usuário prefere ver o agente trabalhar na própria tela a entregar a tarefa a um computador distante."},
+ "tambem": ["Google lança agente grátis no Gemini, ainda sem data no Brasil", "IA prevê como células mudam, do embrião ao avanço de tumores"]}

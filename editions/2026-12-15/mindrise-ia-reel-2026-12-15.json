@@ -1,0 +1,7 @@
+{"faixa": "ameixa-dark",
+ "rotulo": "OpenAI",
+ "manchete": "ChatGPT vê a tela do Mac e opera apps enquanto o usuário fala",
+ "itens": {"rotulo": "Como funciona", "lista": [
+   {"destaque": "Vídeo ao vivo", "texto": "o Skydive vê a tela do Mac e obedece a comandos de voz ou texto"},
+   {"destaque": "Controle", "texto": "o usuário retoma o controle ao mexer o mouse"}]},
+ "por_que_importa": ["Numa tarefa de teste, o ChatGPT levava cerca de 11 minutos.", "O Skydive faz o mesmo em cerca de 2 minutos, com precisão parecida."]}
