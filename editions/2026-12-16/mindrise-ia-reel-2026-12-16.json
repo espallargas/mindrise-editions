@@ -1,0 +1,22 @@
+{
+ "faixa": "lavanda",
+ "rotulo": "Nubank",
+ "manchete": "ChatGPT e Claude ganham acesso à conta do Nubank e preparam Pix de compras",
+ "itens": {
+  "rotulo": "Como funciona",
+  "lista": [
+   {
+    "destaque": "Controle",
+    "texto": "o cliente escolhe quais dados o agente vê e define limites de pagamento"
+   },
+   {
+    "destaque": "Aprovação",
+    "texto": "cada pagamento só sai com a autorização final do cliente no app"
+   }
+  ]
+ },
+ "por_que_importa": [
+  "Com agentes, a decisão começa numa conversa com o ChatGPT ou o Claude.",
+  "O banco aposta que o cliente continua no Nubank, independentemente do assistente que usar."
+ ]
+}

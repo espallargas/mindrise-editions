@@ -1,0 +1,43 @@
+{
+ "faixa": "lavanda",
+ "capa": {
+  "manchete": "ChatGPT e Claude ganham acesso à conta do Nubank e preparam Pix de compras"
+ },
+ "miolo": [
+  {
+   "tipo": "texto",
+   "rotulo": "O que aconteceu",
+   "titulo": "O Nubank para IAs conecta assistentes à conta",
+   "paragrafos": [
+    "O Nubank lançou nesta segunda o Nubank para IAs, que conecta à conta qualquer assistente compatível com o MCP (padrão aberto criado pela Anthropic).",
+    "Cada pagamento só sai com a autorização final do cliente no app."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "rotulo": "Controle",
+   "titulo": "O cliente escolhe quais dados o agente vê",
+   "paragrafos": [
+    "O cliente escolhe quais dados o agente vê, define limites de pagamento e pode cortar o acesso pelo app.",
+    "O agente não faz Pix para pessoas, não paga com cartão nem pede empréstimos."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "rotulo": "Quem tem acesso",
+   "titulo": "Por enquanto, parte dos clientes",
+   "paragrafos": [
+    "Por enquanto, o acesso vale para parte dos clientes Ultravioleta e Croma.",
+    "No mesmo dia, o BTG Pactual liberou o acesso desses assistentes às contas, mas só para consulta."
+   ]
+  }
+ ],
+ "por_que_importa": {
+  "rotulo": "Nubank",
+  "texto": "Num banco digital, o cliente decide dentro do app; com agentes, a decisão começa numa conversa com o ChatGPT ou o Claude. A Forbes já apontava que bancos podem perder a fidelidade do cliente se ele passar a cuidar de seu dinheiro por esses assistentes. Ao manter a aprovação de cada Pix no próprio app, o banco aposta que o cliente continua no Nubank, independentemente do assistente que usar."
+ },
+ "tambem": [
+  "Meta libera ferramentas para IA provar que correções fecham falhas",
+  "Braço robótico aprende tarefas através de simulação e roda em placa de 8 GB"
+ ]
+}
