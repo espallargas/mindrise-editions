@@ -1,0 +1,27 @@
+{
+ "faixa": "ameixa-dark",
+ "rotulo": "Google",
+ "manchete": "Escolas poderão usar a busca do Google sem IA após acordo bilionário",
+ "numero": {
+  "rotulo": "O acordo",
+  "valor": "US$ 1 bi",
+  "texto": "o maior acordo já fechado com base na lei americana de privacidade infantil"
+ },
+ "itens": {
+  "rotulo": "O que muda",
+  "lista": [
+   {
+    "destaque": "Escolas",
+    "texto": "poderão usar uma busca sem os resumos feitos por IA"
+   },
+   {
+    "destaque": "Pais",
+    "texto": "poderão desligar o Gemini dos filhos"
+   }
+  ]
+ },
+ "por_que_importa": [
+  "O acordo devolve a escolha às escolas.",
+  "O Google passa a depender de convencer professores e famílias a manter a IA ligada."
+ ]
+}

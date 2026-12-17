@@ -1,0 +1,43 @@
+{
+ "faixa": "ameixa-dark",
+ "capa": {
+  "manchete": "Escolas poderão usar a busca do Google sem IA após acordo bilionário"
+ },
+ "miolo": [
+  {
+   "tipo": "texto",
+   "rotulo": "O que aconteceu",
+   "titulo": "Google encerra acusação sobre o Gemini e crianças",
+   "paragrafos": [
+    "O Google aceitou pagar US$ 1 bilhão (cerca de R$ 5,8 bilhões) para encerrar a acusação de que liberou o Gemini a menores de 13 anos sem autorização dos pais.",
+    "A acusação foi feita pela FTC, que fiscaliza empresas nos EUA."
+   ]
+  },
+  {
+   "tipo": "numero",
+   "rotulo": "Recorde",
+   "valor": "US$ 1 bilhão",
+   "legenda": "o maior acordo já fechado com base na lei americana de privacidade infantil",
+   "paragrafos": [
+    "Em 2019, o YouTube, do próprio Google, pagou US$ 170 milhões (cerca de R$ 1 bilhão), recorde na época."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "rotulo": "O que muda",
+   "titulo": "Escolas e pais poderão desligar a IA",
+   "paragrafos": [
+    "Escolas de educação básica do mundo todo poderão usar uma busca sem os resumos feitos por IA e sem o Modo IA. A busca sem IA chega às escolas nos próximos meses.",
+    "Os pais poderão desligar o Gemini dos filhos pelo Family Link, app de controle parental do Google."
+   ]
+  }
+ ],
+ "por_que_importa": {
+  "rotulo": "Google",
+  "texto": "Para o Google, a IA era \"inseparável\" da busca: quem recusasse o Gemini perdia o buscador. O acordo devolve a escolha às escolas, onde o Google já tem presença grande: segundo a empresa, 150 milhões de alunos e professores usam o Classroom, sua plataforma de aulas. Com o botão de desligar nas mãos de escolas e pais, o Google passa a depender de convencer professores e famílias a manter a IA ligada para alcançar os usuários mais jovens."
+ },
+ "tambem": [
+  "Novo Gemini acha 140 falhas desconhecidas no código do Chrome",
+  "Em 13 horas, hackers com IA invadem 81 servidores do governo americano"
+ ]
+}
