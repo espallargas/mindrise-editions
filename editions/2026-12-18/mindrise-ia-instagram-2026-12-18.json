@@ -1,0 +1,42 @@
+{
+ "faixa": "lavanda",
+ "capa": {
+  "manchete": "Anthropic oferece até US$ 100 milhões para testar ideias de biologia do Claude"
+ },
+ "miolo": [
+  {
+   "tipo": "texto",
+   "rotulo": "O que aconteceu",
+   "titulo": "Anthropic publica catálogo aberto de hipóteses do Claude",
+   "paragrafos": [
+    "Receptores de olfato no focinho de tubarões estão entre as centenas de hipóteses do Claude Conjectures, catálogo aberto que a Anthropic publicou nesta quinta a partir de dados públicos de genomas."
+   ]
+  },
+  {
+   "tipo": "numero",
+   "rotulo": "As bolsas",
+   "valor": "US$ 100 mi",
+   "legenda": "no máximo, para quem testar as hipóteses em laboratório",
+   "paragrafos": [
+    "Cada projeto aceito recebe US$ 120 mil (cerca de R$ 690 mil) e US$ 100 mil em créditos do Claude."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "rotulo": "Os testes",
+   "titulo": "Só quatro hipóteses têm evidência preliminar",
+   "paragrafos": [
+    "Em cerca de dois meses, agentes do Claude geraram dezenas de milhares de hipóteses. A Anthropic publicou as melhores, algumas centenas.",
+    "Por ora, só quatro hipóteses têm evidência preliminar, obtida no laboratório da própria Anthropic."
+   ]
+  }
+ ],
+ "por_que_importa": {
+  "rotulo": "Anthropic",
+  "texto": "Na biologia, a Anthropic muda de tática e paga cientistas de fora para confirmar ou derrubar as hipóteses do Claude, num momento em que o governo Trump tenta esvaziar as bolsas federais de pesquisa. A Anthropic sempre defendeu o potencial da IA na biologia e na medicina e, agora, entra no jogo, mesmo admitindo que parte das hipóteses pode estar errada."
+ },
+ "tambem": [
+  "Mistral diz que novo modelo aberto supera todos os americanos",
+  "Startup de Mira Murati lança IA de voz que age enquanto conversa"
+ ]
+}

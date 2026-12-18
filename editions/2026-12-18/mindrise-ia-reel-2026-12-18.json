@@ -1,0 +1,27 @@
+{
+ "faixa": "lavanda",
+ "rotulo": "Anthropic",
+ "manchete": "Anthropic oferece até US$ 100 milhões para testar ideias de biologia do Claude",
+ "numero": {
+  "rotulo": "As bolsas",
+  "valor": "US$ 100 mi",
+  "texto": "no máximo, para quem testar as hipóteses em laboratório"
+ },
+ "itens": {
+  "rotulo": "Os detalhes",
+  "lista": [
+   {
+    "destaque": "US$ 120 mil",
+    "texto": "para cada projeto aceito"
+   },
+   {
+    "destaque": "Quatro hipóteses",
+    "texto": "têm evidência preliminar, obtida no laboratório da própria Anthropic"
+   }
+  ]
+ },
+ "por_que_importa": [
+  "Na biologia, a Anthropic paga cientistas de fora para confirmar ou derrubar as hipóteses do Claude.",
+  "Parte das hipóteses pode estar errada."
+ ]
+}
