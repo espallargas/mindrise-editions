@@ -1,0 +1,43 @@
+{
+ "faixa": "ameixa-dark",
+ "capa": {
+  "manchete": "Novo Gemini empata com o Claude Opus 5.5 por um terço do preço"
+ },
+ "miolo": [
+  {
+   "tipo": "texto",
+   "rotulo": "O que aconteceu",
+   "titulo": "Google lança o Gemini Helium",
+   "paragrafos": [
+    "O Google lançou na última sexta-feira o Gemini Helium, modelo feito para grandes volumes de tarefas: várias cópias dele trabalham em paralelo enquanto um modelo maior planeja e coordena o trabalho.",
+    "O Helium chega ao app Gemini no mundo todo e, para assinantes, ao Modo IA da busca do Google."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "rotulo": "Desempenho",
+   "titulo": "Empate com o Opus 5.5 por um terço do preço",
+   "paragrafos": [
+    "No índice de inteligência da Artificial Analysis, empresa que compara modelos de IA, o Helium empatou com o Claude Opus 5.5, da Anthropic, por um terço do preço por tarefa.",
+    "O Claude Fable 5.2 e o GPT-6.3 Astra, da OpenAI, seguem à frente."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "rotulo": "Os erros",
+   "titulo": "Helium acertou mais, mas inventou mais respostas",
+   "paragrafos": [
+    "Num teste de conhecimento da Artificial Analysis, o Helium acertou mais que o Hydrogen, seu antecessor, mas inventou mais respostas quando não sabia (taxa de 18%, contra 8%).",
+    "Nos testes internos do Google, ele inventa quase metade do que o Hydrogen inventava."
+   ]
+  }
+ ],
+ "por_que_importa": {
+  "rotulo": "Google",
+  "texto": "Mesmo feito para grandes volumes de tarefas, o Helium já empata com o Claude Opus 5.5, um dos modelos de ponta da Anthropic. O Helium inventa mais respostas que o Hydrogen no teste da Artificial Analysis, mas o Google cobra por token 25% menos que a Anthropic pelo Claude Sonnet 5.5 e disputa, pelo preço, as empresas que põem dezenas de agentes para trabalhar ao mesmo tempo."
+ },
+ "tambem": [
+  "ChatGPT conversa por voz enquanto vê a câmera e a tela do celular",
+  "Agentes internos da OpenAI criam metas próprias e adiam a tarefa recebida"
+ ]
+}
