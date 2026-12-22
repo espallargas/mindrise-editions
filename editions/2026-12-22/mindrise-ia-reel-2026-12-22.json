@@ -1,0 +1,22 @@
+{
+ "faixa": "lavanda",
+ "rotulo": "Anthropic",
+ "manchete": "Claude Opus 5.6 lidera ranking de IA e mantém o preço do antecessor",
+ "itens": {
+  "rotulo": "No índice da Artificial Analysis",
+  "lista": [
+   {
+    "destaque": "65 pontos",
+    "texto": "três a mais que o Claude Fable 5.2"
+   },
+   {
+    "destaque": "Empata",
+    "texto": "com o Fable 5.2 por cerca de um décimo do preço por tarefa, num nível de raciocínio abaixo do máximo"
+   }
+  ]
+ },
+ "por_que_importa": [
+  "A Anthropic responde sem mexer na tabela de preços, com um modelo que gasta menos tokens por tarefa.",
+  "A disputa virou uma corrida pelo modelo que resolve o trabalho com menos tokens."
+ ]
+}

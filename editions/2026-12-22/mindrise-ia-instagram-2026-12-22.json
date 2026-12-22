@@ -1,0 +1,43 @@
+{
+ "faixa": "lavanda",
+ "capa": {
+  "manchete": "Claude Opus 5.6 lidera ranking de IA e mantém o preço do antecessor"
+ },
+ "miolo": [
+  {
+   "tipo": "texto",
+   "rotulo": "O que aconteceu",
+   "titulo": "Anthropic lança o Claude Opus 5.6 e o Sonnet 5.6",
+   "paragrafos": [
+    "A Anthropic lançou nesta segunda o Claude Opus 5.6 e o Sonnet 5.6 pelo mesmo preço por token das versões 5.5.",
+    "O Opus 5.6 marcou 65 pontos no índice da Artificial Analysis, empresa que compara modelos de IA, três a mais que o Claude Fable 5.2."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "rotulo": "Preço por tarefa",
+   "titulo": "Empate com o Fable 5.2 por cerca de um décimo do preço",
+   "paragrafos": [
+    "Num nível de raciocínio um pouco abaixo do máximo, o Opus 5.6 empata com o Fable 5.2 por cerca de um décimo do preço por tarefa, segundo a Artificial Analysis.",
+    "O Claude Fable 5.2, que liderava, segue como a escolha da Anthropic para comandar outros agentes e trabalhar dias sem supervisão."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "rotulo": "Os limites",
+   "titulo": "Abaixo das versões 5.5 em outro teste",
+   "paragrafos": [
+    "Num outro teste da Artificial Analysis, com trabalho intelectual feito por agentes, o Opus 5.6 e o Sonnet 5.6 ficaram abaixo das versões 5.5.",
+    "No Opus 5.6, pesquisa sobre a primeira etapa da criação de grandes modelos de linguagem é desviada para o Opus 5.5."
+   ]
+  }
+ ],
+ "por_que_importa": {
+  "rotulo": "Anthropic",
+  "texto": "A Anthropic responde sem mexer na tabela de preços, com um modelo que gasta menos tokens por tarefa. A comparação por tarefa vem de um único avaliador, mas a disputa entre Anthropic, OpenAI e Google virou uma corrida pelo modelo que resolve o trabalho com menos tokens, e nela a Anthropic chega em primeiro no índice."
+ },
+ "tambem": [
+  "Modelo da OpenAI que projeta chips chega primeiro a empresas escolhidas",
+  "Pacotes falsos para agentes de IA chegam ao topo de um diretório e roubam senhas"
+ ]
+}
