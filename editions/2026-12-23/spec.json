@@ -1,0 +1,11 @@
+{
+ "data": "2026-12-23",
+ "fundo": "ameixa-mid",
+ "motivo": "quatro-blocos-um-corrigido",
+ "ideia": "Quatro blocos de código com um furo cada, e só um deles tapado: o Claude aponta 85 mil falhas em projetos de código aberto, e um quarto delas já foi corrigido.",
+ "evento": {
+  "titulo": "Anthropic mostra resultados iniciais do OSS Scanner, que acha falhas em código aberto",
+  "empresa": "Anthropic",
+  "categoria": "Riscos e segurança"
+ }
+}
