@@ -1,0 +1,42 @@
+{
+ "faixa": "ameixa-dark",
+ "capa": {
+  "manchete": "Em dois meses, Claude aponta 85 mil falhas em projetos de código aberto"
+ },
+ "miolo": [
+  {
+   "tipo": "texto",
+   "rotulo": "O que aconteceu",
+   "titulo": "85% das correções do Claude fecharam a falha sem abrir outra",
+   "paragrafos": [
+    "Em outubro, a Anthropic lançou o OSS Scanner, ferramenta gratuita em que o Claude procura falhas de segurança em projetos de código aberto e sugere a correção.",
+    "Das correções escritas pelo Claude, 85% fecharam a falha sem abrir outra, contra 62% das feitas pelos mantenedores dos projetos."
+   ]
+  },
+  {
+   "tipo": "numero",
+   "rotulo": "Os primeiros números",
+   "valor": "85 mil",
+   "legenda": "falhas apontadas em 594 projetos",
+   "paragrafos": [
+    "Os responsáveis pelos projetos corrigiram um quarto delas."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "rotulo": "A conferência",
+   "titulo": "Especialistas confirmaram 99 de 100 achados graves",
+   "paragrafos": [
+    "Especialistas externos que revisaram 100 achados graves confirmaram 99, mas a Anthropic admite que eles viam a classificação de gravidade dada pela ferramenta, o que pode ter influenciado a avaliação."
+   ]
+  }
+ ],
+ "por_que_importa": {
+  "rotulo": "Anthropic",
+  "texto": "Neste mês, Google e OpenAI liberaram seus modelos de segurança mais fortes só a quem atua em defesa cibernética e foi previamente aprovado; a Anthropic oferece o OSS Scanner de graça a qualquer projeto aberto que se inscreva e paga o uso do Claude. Os números vêm da própria empresa e só de projetos que escolheram participar."
+ },
+ "tambem": [
+  "Chamados de emergência à Cloudflare sobem 3.000% em meio a ataques com agentes de IA",
+  "Google põe vigia que confere cada ação de seus agentes antes de executá-la"
+ ]
+}

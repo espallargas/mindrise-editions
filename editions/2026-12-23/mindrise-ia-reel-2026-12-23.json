@@ -1,0 +1,27 @@
+{
+ "faixa": "ameixa-dark",
+ "rotulo": "Anthropic",
+ "manchete": "Em dois meses, Claude aponta 85 mil falhas em projetos de código aberto",
+ "numero": {
+  "rotulo": "Em dois meses",
+  "valor": "85 mil",
+  "texto": "falhas em projetos de código aberto"
+ },
+ "itens": {
+  "rotulo": "Fecharam a falha sem abrir outra",
+  "lista": [
+   {
+    "destaque": "85%",
+    "texto": "das correções escritas pelo Claude"
+   },
+   {
+    "destaque": "62%",
+    "texto": "das feitas pelos mantenedores dos projetos"
+   }
+  ]
+ },
+ "por_que_importa": [
+  "A Anthropic oferece o OSS Scanner de graça a qualquer projeto aberto que se inscreva.",
+  "Os números vêm da própria empresa."
+ ]
+}
